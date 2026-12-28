@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Make a Roblox Game With Claude: 7 Steps | BeforeTheAI</title>
+<meta name="description" content="Plan, build and test a Roblox game with Claude, step by step. Connect it to Roblox Studio so it can play your game and find what is broken. Prompts included.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://beforetheai.com/guides/claude-roblox-game">
+<meta property="og:title" content="How to Make a Roblox Game With Claude: 7 Steps | BeforeTheAI">
+<meta property="og:description" content="Plan, build and test a Roblox game with Claude, step by step. Connect it to Roblox Studio so it can play your game and find what is broken. Prompts included.">
+<meta property="og:url" content="https://beforetheai.com/guides/claude-roblox-game">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BeforeTheAI">
+<meta property="og:image" content="https://beforetheai.com/og-home.jpg">
+<meta property="og:image:alt" content="How to Make a Roblox Game With Claude: 7 Steps | BeforeTheAI">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://beforetheai.com/#org", "name": "BeforeTheAI", "url": "https://beforetheai.com/", "logo": "https://beforetheai.com/apple-touch-icon.png", "email": "josh@beforetheai.com", "founder": {"@type": "Person", "name": "Josh"}, "sameAs": ["https://www.youtube.com/@BeforeTheAI", "https://www.instagram.com/beforetheai", "https://www.skool.com/beforetheai-6063"]}, {"@type": "WebSite", "@id": "https://beforetheai.com/#site", "url": "https://beforetheai.com/", "name": "BeforeTheAI", "publisher": {"@id": "https://beforetheai.com/#org"}}, {"@type": "Article", "headline": "How to Make a Roblox Game With Claude (and Let It Playtest)", "description": "Plan, build and test a Roblox game with Claude, step by step. Connect it to Roblox Studio so it can play your game and find what is broken. Prompts included.", "image": "https://beforetheai.com/og-home.jpg", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Person", "name": "Josh", "url": "https://beforetheai.com/#josh"}, "publisher": {"@id": "https://beforetheai.com/#org"}, "mainEntityOfPage": "https://beforetheai.com/guides/claude-roblox-game"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://beforetheai.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://beforetheai.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to Make a Roblox Game With Claude (and Let It Playtest)"}]}]}</script>
+<script src="/track.js" defer></script>
+<script src="/motion.js" defer></script>
+</head>
+<body>
+<div class="hero-bg"><div class="wrap"><nav>
+   <a class="brand" href="/"><span class="logo">B</span>BeforeTheAI</a>
+   <a class="l" href="/courses">Courses</a><a class="l" href="/#build">What you build</a><a class="l" href="/#videos">Free videos</a><a class="l" href="/guides/">Guides</a><a class="l" href="/news/">AI news</a><a class="l" href="/#josh">About Josh</a><a class="l" href="/contact">Contact</a>
+   <a class="btn sm" href="/#join">Start free</a><details class="mm"><summary>Menu</summary><div><a href="/courses">Courses</a><a href="/#build">What you build</a><a href="/#videos">Free videos</a><a href="/guides/">Guides</a><a href="/news/">AI news</a><a href="/#josh">About Josh</a><a href="/contact">Contact</a></div></details>
+  </nav></div></div>
+<main class="wrap doc guide">
+<p class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
+<h1>How to Make a Roblox Game With Claude (and Let It Playtest)</h1>
+<p class="d">By Josh, BeforeTheAI. December 28, 2026.</p>
+<p class="lead">Claude can write a Roblox game, and it can also connect to Roblox Studio and play it. When I let it playtest the game we built, it found eight problems that every code check had missed.</p>
+<h2>1. Ask for a plan, not a game</h2><p>Type "make me a Roblox game" and Claude has to guess everything. Start with one page: who it's for, what players do every 10 seconds and why they'd come back tomorrow. Ours became Rig Island, a mining game built around one decision: sell your coins now or wait for a better price.</p>
+<h2>2. Build it in small pieces</h2><p>I had Claude split the game into seven scripts instead of one giant file. Put two rules in every prompt:</p><ul><li><b>Keep every price and timer in one settings file.</b> You'll change them for weeks.</li><li><b>The server decides, the player asks.</b> Without that, a cheater can tell your game they have a billion dollars and it will believe them.</li></ul>
+<h2>3. Make Claude write the checks</h2><p>Can you buy something you can't afford? Does your money save when you leave? We ended up with about 32 checks, and all of them ran again after every change. Ask Claude to break something on purpose first. If a check still passes on broken code, it's useless.</p>
+<h2>4. Connect Claude to Roblox Studio</h2><ol><li>Save a copy of your game first. A connected AI can read and change any game you can open in Studio.</li><li>In Roblox Studio, open Assistant, click the three dots, then Manage MCP Servers.</li><li>Turn on "Enable Studio as MCP server".</li><li>Open Quick connect, turn on Claude, then restart both programs.</li><li>Look for the green dot under the same switch. Green means it's connected.</li></ol><p>Mine didn't go that smoothly, because Claude wasn't on my list at first. If you get stuck, tell Claude exactly what you see on your screen, or use Roblox's manual setup steps.</p>
+<h2>5. Let Claude play it</h2><div class="prompt"><pre>Press play in Studio. Play my game like a new player who has never seen it. Buy something, collect, sell, and open every single window. Take a picture at each step and list everything that is broken, hidden, or confusing. Don't fix anything yet.</pre><button type="button">Copy</button></div><p>"Don't fix anything yet" is the most important line. You want the full list first, so you can decide what matters. Ours included a sell sign sunk into the floor, a chat box covering the menu and a hint that told players to do the wrong thing.</p>
+<h2>6. Fix it, then play again</h2><div class="prompt"><pre>Fix these in order of how likely they are to make a new player quit. After each fix, play that part again and show me the picture. If a fix changes anything else, tell me.</pre><button type="button">Copy</button></div><p>Then test saving yourself: earn something, stop the game, start it again and check it's still there.</p>
+<h2>7. Check the settings before you launch</h2><div class="prompt"><pre>Act like the person who has to approve the game before strangers play it. Compare the game settings on Roblox with what the game was built for, such as player limit, saving, privacy, and who can join. List anything that doesn't match.</pre><button type="button">Copy</button></div><p>This caught our biggest mistake, and it wasn't in the code. The island had room for six players, but the Roblox page allowed fifty. Player seven would have joined with nothing to do.</p>
+<h2>What Claude can't tell you</h2><p>It can tell you if your game works. It can't tell you if it's fun. Hand it to three real people, explain nothing and watch where they stop. That's your next list.</p>
+<h2>Watch it done</h2>
+<a class="gv" href="https://www.youtube.com/watch?v=oDEgoVlt8dQ" data-v="oDEgoVlt8dQ" data-t="Claude Built a Roblox Game, Then Played It (It Found 8 Problems)" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/oDEgoVlt8dQ/hqdefault.jpg" alt="Video: Claude Built a Roblox Game, Then Played It (It Found 8 Problems)" loading="lazy" width="480" height="270"><i></i></div></a>
+<div class="gcta"><h2>New to Claude? Start here first</h2><p>The free challenge builds your own AI assistant in 7 days, 20 to 30 minutes at a time, and ends with a certificate.</p><a class="btn" href="/?src=guide-roblox#join">Start the free challenge</a></div>
+<h2>Keep going</h2><ul><li><a href="/guides/claude-projects">How to Set Up a Claude Project (Step by Step)</a></li><li><a href="/guides/claude-skills">Claude Skills Explained: Teach It Once, Reuse It Forever</a></li></ul>
+<p class="d">Menus change. Official steps: <a href="https://create.roblox.com/docs/studio/mcp" target="_blank" rel="noopener">Roblox: connect to the Studio MCP server</a>.</p>
+</main>
+<script>
+document.querySelectorAll('.prompt').forEach(function(p){var b=p.querySelector('button'),t=p.querySelector('pre');b.addEventListener('click',function(){var no=function(){getSelection().selectAllChildren(t);b.textContent='Press Ctrl+C';};navigator.clipboard?navigator.clipboard.writeText(t.textContent).then(function(){b.textContent='Copied';},no):no();});});
+var v=document.querySelector('[data-v]');v.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.v+'?autoplay=1&rel=0';f.title=v.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';v.querySelector('.th').replaceChildren(f);});
+</script>
+<footer>
+ <div class="wrap">
+  <span>© 2026 BeforeTheAI</span><a href="/courses">Courses</a><a href="/guides/">Free guides</a><a href="/news/">AI news</a><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="/contact">Contact us</a><a href="mailto:josh@beforetheai.com">josh@beforetheai.com</a><a href="https://www.youtube.com/@BeforeTheAI" target="_blank" rel="noopener">YouTube</a>
+  <small>BeforeTheAI is independent. It is not affiliated with or endorsed by Anthropic, OpenAI, YouTube or Skool. Claude and ChatGPT are trademarks of their owners.</small>
+ </div>
+</footer>
+</body></html>

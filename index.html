@@ -71,7 +71,7 @@
        <label for="e">Email</label>
        <input id="e" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
        <input class="hp" id="w" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-       <div class="cf-turnstile" data-sitekey="0x4AAAAAAHGbVW0mBXJIVNZ2" data-appearance="interaction-only" data-theme="dark" data-size="flexible"></div>
+       <div class="cf-turnstile" style="margin:12px 0 0" data-sitekey="0x4AAAAAAHGbVW0mBXJIVNZ2" data-appearance="interaction-only" data-theme="dark" data-size="flexible"></div>
        <button id="b" type="submit">Send me Day 1</button>
        <div class="err" id="err" role="alert"></div>
       </form>
@@ -270,7 +270,7 @@ document.getElementById('f').addEventListener('submit', function(ev){
     document.getElementById('done').style.display='block';
   }).catch(function(x){
     b.disabled=false; b.textContent='Send me Day 1';
-    err.textContent=x.message==='bot'?'We could not confirm you are human. If you use an ad blocker, turn it off for this page and try again.':'Something went wrong. Please try again.'; err.style.display='block';
+    err.textContent=x.message==='bot'?'If you see a "Verify you are human" box, tick it and try again. If you don\'t, turn off any ad blocker for this page and reload.':'Something went wrong. Please try again.'; err.style.display='block';
     if(window.turnstile){turnstile.reset();}
   });
 });

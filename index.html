@@ -27,6 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://beforetheai.com/#org", "name": "BeforeTheAI", "url": "https://beforetheai.com/", "logo": "https://beforetheai.com/apple-touch-icon.png", "email": "josh@beforetheai.com", "founder": {"@type": "Person", "name": "Josh"}, "sameAs": ["https://www.youtube.com/@BeforeTheAI", "https://www.instagram.com/beforetheai", "https://www.skool.com/beforetheai-6063"]}, {"@type": "WebSite", "@id": "https://beforetheai.com/#site", "url": "https://beforetheai.com/", "name": "BeforeTheAI", "publisher": {"@id": "https://beforetheai.com/#org"}}]}</script>
 <script src="/track.js" defer></script>
 <script src="/motion.js" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 <header class="hero-bg">
@@ -70,6 +71,7 @@
        <label for="e">Email</label>
        <input id="e" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
        <input class="hp" id="w" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+       <div class="cf-turnstile" data-sitekey="0x4AAAAAAHGbVW0mBXJIVNZ2" data-appearance="interaction-only" data-theme="dark" data-size="flexible"></div>
        <button id="b" type="submit">Send me Day 1</button>
        <div class="err" id="err" role="alert"></div>
       </form>
@@ -244,8 +246,15 @@ Watch:</pre></li></ol>
 </footer>
 
 <script>
-var ENDPOINT = "https://script.google.com/macros/s/AKfycbyZyN4fH5ZLCYIQUDrlVnhQzu432B6TgLjZy1MedREG3ztulrqV33FI_F-6sv2WzTUh/exec";
+var ENDPOINT = "https://beforetheai-signup.superflyjoshua.workers.dev/";
 var SRC = (new URLSearchParams(location.search).get('src') || 'site').replace(/[^a-z0-9_-]/gi,'').slice(0,30);
+// Waits up to 10 seconds for the Cloudflare bot check to finish.
+function human(tries){
+  var t=window.turnstile&&turnstile.getResponse();
+  if(t){return Promise.resolve(t);}
+  if(!tries){return Promise.reject(new Error('bot'));}
+  return new Promise(function(ok){setTimeout(ok,250);}).then(function(){return human(tries-1);});
+}
 document.getElementById('f').addEventListener('submit', function(ev){
   ev.preventDefault();
   var n=document.getElementById('n').value.trim(), e=document.getElementById('e').value.trim(), err=document.getElementById('err'), b=document.getElementById('b');
@@ -253,12 +262,16 @@ document.getElementById('f').addEventListener('submit', function(ev){
   if(document.getElementById('w').value){return;}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){err.textContent='Please enter a valid email.';err.style.display='block';return;}
   b.disabled=true; b.textContent='Sending...';
-  fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,email:e,src:SRC})}).then(function(){
+  human(40).then(function(t){
+    return fetch(ENDPOINT,{method:'POST',body:new URLSearchParams({name:n,email:e,src:SRC,token:t})});
+  }).then(function(r){
+    if(!r.ok){throw new Error(r.status===403?'bot':'send');}
     document.getElementById('formArea').style.display='none';
     document.getElementById('done').style.display='block';
-  }).catch(function(){
+  }).catch(function(x){
     b.disabled=false; b.textContent='Send me Day 1';
-    err.textContent='Something went wrong. Please try again.'; err.style.display='block';
+    err.textContent=x.message==='bot'?'We could not confirm you are human. If you use an ad blocker, turn it off for this page and try again.':'Something went wrong. Please try again.'; err.style.display='block';
+    if(window.turnstile){turnstile.reset();}
   });
 });
 document.querySelectorAll('[data-v]').forEach(function(a){

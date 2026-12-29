@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-27",
+ "no": 1,
+ "title": "Two big launches, one chip bill and a hiring law that starts Friday",
+ "subject": "What actually mattered in AI this week",
+ "preheader": "New Claude models, OpenAI’s invite-only GPT-Ada and an AI hiring law that starts January 1.",
+ "intro": [
+  "Anthropic and OpenAI both had news on Monday, but only one of them gave you something you can use today. Washington passed a chip bill, and Colorado’s new rules for AI in hiring start Friday.",
+  "Here’s what changed, what it means for you and one thing to try."
+ ],
+ "tiles": [],
+ "asof": "Facts gathered December 27, 2026, and checked against news reports.",
+ "sections": [
+  {
+   "h": "The week in one table",
+   "kind": "table",
+   "cols": [
+    "What happened",
+    "Can you use it?",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "Claude Opus 5.6 and Sonnet 5.6 launched",
+     "Yes. Sonnet 5.6 is the new default on the free plan",
+     "Better answers at the same price"
+    ],
+    [
+     "OpenAI showed GPT-Ada",
+     "Not yet. Invite-only",
+     "A look at where AI is heading in engineering"
+    ],
+    [
+     "Congress passed an AI chip export bill",
+     "No action needed",
+     "Tighter rules on which chips can be sold abroad"
+    ],
+    [
+     "Colorado’s AI hiring law starts January 1",
+     "Check it if you hire there",
+     "More states are writing their own rules"
+    ]
+   ]
+  },
+  {
+   "h": "New Claude models, same price",
+   "kind": "text",
+   "p": [
+    "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21. If you use Claude for free, you’re now on Sonnet 5.6 without doing anything. Opus 5.6 is the stronger one and needs a paid plan.",
+    "Many paid plans also have higher usage limits through January 3. If you’ve been putting off a bigger project, this is a good week for it."
+   ]
+  },
+  {
+   "h": "GPT-Ada is impressive, and you can’t have it",
+   "kind": "text",
+   "p": [
+    "OpenAI is letting a small group of companies, including AMD, Shopify and Epic Games, test a new model called GPT-Ada. In its own tests, the model designed a working computer processor from a written description. That was in simulation, not a chip you can hold.",
+    "There’s no public release date. When you see posts saying it changes everything, remember that almost nobody outside that group has tried it."
+   ]
+  },
+  {
+   "h": "Two rules to know about",
+   "kind": "bullets",
+   "items": [
+    "**Chips:** the House voted 331 to 0 on December 21 to tighten export rules on advanced AI chips. The Senate had already passed it, so it went to the president.",
+    "**Hiring:** Colorado’s narrower AI law takes effect January 1, 2027. It covers AI used in decisions like hiring and school admissions. If your company screens applicants in Colorado with AI, ask who’s handling it."
+   ]
+  },
+  {
+   "h": "Try this: your 2026 in one page",
+   "kind": "prompt",
+   "p": [
+    "The last week of the year is a good time to let AI interview you. Paste this into Claude or ChatGPT."
+   ],
+   "prompt": "Interview me about my work in 2026. Ask one question at a time, seven in total: what I finished, what I’m proud of, what took too long, what I kept repeating, what I learned, who helped me and what I want next.\n\nThen write:\n1. A one-page summary I could share with my boss.\n2. Three resume bullets with numbers where I gave them. Don’t invent any.\n3. The one repeated task an AI assistant should take over in January, and how to start."
+  },
+  {
+   "h": "Word of the week: reasoning effort",
+   "kind": "text",
+   "p": [
+    "It’s a setting that tells an AI how long to think before it answers. Low is fast and fine for an email. High is slower and better for a tricky problem, like comparing two contracts. If an answer feels shallow, try more effort before you rewrite your prompt."
+   ]
+  },
+  {
+   "h": "What to watch next week",
+   "kind": "bullets",
+   "items": [
+    "Whether the president signs the chip bill.",
+    "Whether OpenAI says when GPT-Ada will open up to more people.",
+    "How companies respond once Colorado’s law is in force."
+   ]
+  }
+ ]
+}

@@ -36,7 +36,7 @@
   <nav>
    <a class="brand" href="/"><span class="logo">B</span>BeforeTheAI</a>
    <a class="l" href="/#try">Try Day 1</a><a class="l" href="/courses">Courses</a><a class="l" href="/#build">What you build</a><a class="l" href="/#videos">Free videos</a><a class="l" href="/guides/">Guides</a><a class="l" href="/news/">AI news</a><a class="l" href="/#josh">About Josh</a><a class="l" href="/contact">Contact</a>
-   <a class="btn sm" href="#join">Start free</a><details class="mm"><summary>Menu</summary><div><a href="/courses">Courses</a><a href="/#build">What you build</a><a href="/#videos">Free videos</a><a href="/guides/">Guides</a><a href="/news/">AI news</a><a href="/#josh">About Josh</a><a href="/contact">Contact</a></div></details>
+   <a class="btn sm" href="#join">Start free</a><details class="mm"><summary>Menu</summary><div><a href="/courses">Courses</a><a href="/#build">What you build</a><a href="/#videos">Free videos</a><a href="/guides/">Guides</a><a href="/news/">AI news</a><a href="/#josh">About Josh</a><a href="/newsletter/">Newsletter</a><a href="/contact">Contact</a></div></details>
   </nav>
   <div class="hero">
    <div class="intro">
@@ -187,6 +187,8 @@ Watch:</pre></li></ol>
  </div>
 </section>
 
+<link rel="stylesheet" href="/newsletter/newsletter.css?v=1"><section class="nl-home" id="newsletter" style="--nl-ink:#14103a;--nl-a:#b79cff;--nl-on:#14103a;--nl-f:Montserrat,Arial,sans-serif"><div class="nl-w"><img src="/newsletter/cover.webp" width="680" height="880" alt="Cover of 50 Claude Prompts for Your Job" loading="lazy"><div><h2>The AI news that matters. <span>And what to do with it.</span></h2><p>Get 50 Claude Prompts for Your Job as a free PDF now, then one plain-English letter every Sunday with what changed in AI and one prompt to try.</p><a class="nl-btn" id="home-newsletter" href="/newsletter/">Get the free prompts and letter</a><small>Free. One email a week. Unsubscribe with one click.</small></div></div></section>
+
 <section class="alt" id="videos">
  <div class="wrap">
   <h2 class="t">See how Josh teaches before you sign up</h2>
@@ -248,7 +250,7 @@ Watch:</pre></li></ol>
 <div class="bar" id="bar"><a class="btn" href="#join">Send me Day 1</a></div>
 <footer>
  <div class="wrap">
-  <span>© 2026 BeforeTheAI</span><a href="/courses">Courses</a><a href="/guides/">Free guides</a><a href="/news/">AI news</a><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="/contact">Contact us</a><a href="mailto:josh@beforetheai.com">josh@beforetheai.com</a><a href="https://www.youtube.com/@BeforeTheAI" target="_blank" rel="noopener">YouTube</a>
+  <span>© 2026 BeforeTheAI</span><a href="/courses">Courses</a><a href="/guides/">Free guides</a><a href="/news/">AI news</a><a href="/newsletter/">Free newsletter</a><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="/contact">Contact us</a><a href="mailto:josh@beforetheai.com">josh@beforetheai.com</a><a href="https://www.youtube.com/@BeforeTheAI" target="_blank" rel="noopener">YouTube</a>
   <small>BeforeTheAI is independent. It is not affiliated with or endorsed by Anthropic, OpenAI, Amazon Web Services, SAS, the Project Management Institute, YouTube or Skool. Claude, ChatGPT and AWS are trademarks of their owners.</small>
  </div>
 </footer>
@@ -258,7 +260,7 @@ var ENDPOINT = "https://beforetheai-signup.superflyjoshua.workers.dev/";
 var SRC = (new URLSearchParams(location.search).get('src') || 'site').replace(/[^a-z0-9_-]/gi,'').slice(0,30);
 // Waits up to 10 seconds for the Cloudflare bot check to finish.
 function human(tries){
-  var t=window.turnstile&&turnstile.getResponse();
+  var t=(document.querySelector('#f [name="cf-turnstile-response"]')||{}).value;
   if(t){return Promise.resolve(t);}
   if(!tries){return Promise.reject(new Error('bot'));}
   return new Promise(function(ok){setTimeout(ok,250);}).then(function(){return human(tries-1);});

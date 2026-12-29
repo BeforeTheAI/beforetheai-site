@@ -41,7 +41,7 @@ B = {
   final=('Your next trade', 'deserves a plan.'), risk=RISK, seo=('Free Sunday Trade Plan: Stock Setups for Beginners', 'A free Sunday email with stock setups to study, the price that proves each one wrong and one chart skill. Includes the Pre-Trade Chart Checklist PDF.')),
 'beforetheai.com': dict(
   key='btai', brand='BeforeTheAI', name='The AI Week', shell='contact.html', js='<script src="/signup.js?v=1" defer></script>', slash='',
-  ink='#14103a', acc='#b79cff', accd='#6d28d9', soft='#f4f0ff', paper='#ffffff', onacc='#14103a', font='Montserrat,Arial,sans-serif',
+  ink='#0b1f4d', acc='#8fb6ff', accd='#1463ff', soft='#f3f7ff', paper='#ffffff', onacc='#0b1f4d', font='Figtree,Arial,sans-serif',
   eyebrow='The free Sunday letter from BeforeTheAI', h1='The AI news that matters.', h1b='And what to do with it.',
   lead='AI moves too fast to follow every day. Every Sunday you get what launched, what it changes for normal people and one thing to try, in plain English.',
   dots=['Free', 'Every Sunday', 'About 5 minutes', 'No coding'],

@@ -1,0 +1,78 @@
+{
+ "kind": "midweek",
+ "date": "2026-12-30",
+ "title": "Find out what your subscriptions really cost",
+ "subject": "Build a subscription tracker tonight, plus 3 AI dates",
+ "preheader": "One prompt, no coding, and a Claude deadline on Sunday evening.",
+ "intro": [
+  "The end of the year is a good time to see what you’re paying for. Most of us could name five subscriptions and forget three more. Tonight’s build puts them all on one page, and you don’t need to write any code."
+ ],
+ "tiles": [],
+ "asof": "Written December 30, 2026.",
+ "sections": [
+  {
+   "h": "Tonight’s build: a subscription tracker",
+   "kind": "prompt",
+   "p": [
+    "Look through last month’s card statement and jot down each subscription, its price and when it renews. Then paste this into Claude or ChatGPT with your list."
+   ],
+   "prompt": "Here are my subscriptions: [name, price, monthly or yearly, next renewal date].\n\nBuild me one simple web page that:\n1. Shows what each one costs per year, and the total.\n2. Lists them by next renewal date, soonest first.\n3. Lets me mark each one keep, cancel or not sure, and shows how much I’d save per year.\n\nBefore you build it, ask me about anything that’s missing or unclear. Don’t guess a price or a date.",
+   "note": "Type the list yourself. Don’t upload the statement, because it has account details on it."
+  },
+  {
+   "h": "Quick tip: check one row by hand",
+   "kind": "text",
+   "p": [
+    "Pick one monthly subscription and multiply it by 12 yourself. If the page shows a different number, tell the AI which row is wrong and what you expected. A clear example like that is easier to fix than “the math is off.”",
+    "Then ask for one change at a time. If something breaks, you’ll know which change did it."
+   ]
+  },
+  {
+   "h": "AI dates to know",
+   "kind": "catalysts",
+   "items": [
+    {
+     "date": "2027-01-01",
+     "what": "AI chip export bill set to become law",
+     "why": "The president said he won’t sign it but will let it take effect. It limits which advanced AI chips can go to companies in China."
+    },
+    {
+     "date": "2027-01-01",
+     "what": "Colorado’s new AI law takes effect",
+     "why": "It covers AI used in decisions like hiring and school admissions. It’s worth a look if you hire there."
+    },
+    {
+     "date": "2027-01-03",
+     "time": "7:00 PM",
+     "what": "Doubled Claude limits end",
+     "why": "This covers Pro, Max and Team plans, not the free plan. If you have a big project, you’ll have more room before then."
+    }
+   ]
+  },
+  {
+   "h": "Two videos to go with it",
+   "kind": "videos",
+   "items": [
+    {
+     "id": "xQE_T7XVJak",
+     "title": "Claude Artifacts in Under 6 Minutes: Build, Fix and Share a Tiny App",
+     "why": "Shows how to make a small app, change one part and share it. It works on the free Claude plan."
+    },
+    {
+     "id": "i5D1i3wXIF8",
+     "title": "I Made a 3D “What If” Video With Claude (Never Opened Blender)",
+     "why": "New today. A bigger project, from the idea to the finished video."
+    }
+   ]
+  },
+  {
+   "h": "Make it your first proof project",
+   "kind": "skool",
+   "p": [
+    "A page you built and tested is proof you can use AI, and that’s more useful than saying you’ve tried it. The free BeforeTheAI Skool has 20 proof projects and a starter kit, so you’ll have a next build ready for January.",
+    "Your small task: post a screenshot of your tracker with made-up numbers and the one thing you had to fix."
+   ],
+   "button": "Join the free Skool"
+  }
+ ]
+}
